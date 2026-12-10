@@ -1,4 +1,5 @@
 [![DOI:10.5281/zenodo.17073619](https://zenodo.org/badge/DOI/10.5281/zenodo.19136582.svg)](https://doi.org/10.5281/zenodo.17073619)
+[![CC BY-SA 4.0](by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0)
 
 # The Seven Wonders of the World: Lecture notes on 21st-century multiphysics
 
